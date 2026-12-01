@@ -1,0 +1,15 @@
+Provider,Qualifying 4 GB Plan,4 GB + 2 TB ($/mo),4 GB + 10 TB ($/mo),4 GB + 7d Backups ($/mo),Effective $/GB RAM,PrivateByte Savings (10 TB)
+PrivateByte,Orbit (2 vCPU / 4 GB / 50 GB),$7.99,$7.99,$7.99,$2.00/GB,Baseline ($7.99/mo)
+DigitalOcean,Basic 2 vCPU / 4 GB (2 vCPU / 4 GB / 80 GB),$24.00,$77.13,$31.20,$6.00/GB,Save 90%
+Vultr,Cloud Compute 2 vCPU / 4 GB (2 vCPU / 4 GB / 80 GB),$20.00,$89.28,No verified 7-day slot bundle,$5.00/GB,Save 91%
+Akamai (Linode),Linode 4 GB (2 vCPU / 4 GB / 80 GB),$24.00,$54.00,No verified 7-day slot bundle,$6.00/GB,Save 85%
+Hetzner,CPX21 (3 vCPU / 4 GB / 80 GB),$38.09,$47.69,$45.59,$9.52/GB,Save 83%
+AWS Lightsail,Linux 4 GB (2 vCPU / 4 GB / 80 GB),$24.00,$434.00,$24.00,$6.00/GB,Save 98%
+OVHcloud,VPS-1 (2 vCPU / 4 GB / 40 GB),$5.35,$5.35,$12.20,$1.34/GB,Parity
+Contabo,Cloud VPS 4 (4 vCPU / 8 GB / 100 GB),$6.60,$6.60,$8.60,$0.82/GB,Parity
+UpCloud,Starter 4 GB / 1 vCPU (1 vCPU / 4 GB / 30 GB),$12.00,$12.00,$33.60,$3.00/GB,Save 33%
+Hostinger,KVM 1 (1 vCPU / 4 GB / 50 GB),$19.49,$19.49,No verified 7-day slot bundle,$4.87/GB,Save 59%
+RackNerd,4 GB KVM VPS (3 vCPU / 4 GB / 65 GB),$28.49,$28.49,No verified 7-day slot bundle,$7.12/GB,Save 72%
+Scaleway,DEV1-M (3 vCPU / 4 GB / 40 GB),$23.50,$23.50,$45.90,$5.88/GB,Save 66%
+Netcup,VPS 500 G11s (Flex) (4 vCPU / 4 GB / 128 GB),$7.95,$7.95,No verified 7-day slot bundle,$1.99/GB,Parity
+BitLaunch,BitLaunch 4 GB (2 vCPU / 4 GB / 80 GB),$28.00,$88.00,No verified 7-day slot bundle,$7.00/GB,Save 91%

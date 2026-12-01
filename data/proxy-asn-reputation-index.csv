@@ -1,0 +1,9 @@
+Proxy Provider,Unused GB Policy,Minimum Entry,3-Mo Outlay (5 GB/mo Resi),Forfeited GB (3 Mo),Real Effective $/GB,Native XMR / No-ID-KYC
+PrivateByte,Never expires,$5.00,$20.45,0.0 GB,$1.36/GB,"Yes: native XMR, USDT (TRC-20), BTC, ETH (no ID KYC)"
+IPRoyal,Never expires,$7.00,$105.00,0.0 GB,$7.00/GB,Crypto accepted; KYC triggered on risk/card tiers
+Webshare,Expires every 30 days,$4.50,$108.00,9.0 GB,$7.20/GB,Card / Google Pay primary (no native XMR)
+Decodo (Smartproxy),Expires every 30 days,$3.50,$84.00,9.0 GB,$5.60/GB,"Card, PayPal, limited crypto (no native XMR)"
+Bright Data,Never expires,$10.00,$126.00,0.0 GB,$8.40/GB,No: government ID / business KYC required
+Oxylabs,Never expires,$8.00,$120.00,0.0 GB,$8.00/GB,Card / enterprise invoice (strict KYC)
+DataImpulse,Never expires,$50.00,$50.00,0.0 GB,$3.33/GB,Crypto & cards accepted
+SOAX,Expires every 30 days,$90.00,$270.00,60.0 GB,$18.00/GB,"Card, PayPal, crypto via checkout (account review)"

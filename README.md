@@ -1,0 +1,33 @@
+# Open Infrastructure Datasets (CGNAT, Cloud VPS TCO, Proxy Expiry & 3-POP RTT)
+
+[![3-POP Latency Verified](https://privatebyte.com/tools/badge/latency.svg)](https://privatebyte.com/tools/latency)
+[![ASN Verified](https://privatebyte.com/tools/badge/asn.svg)](https://privatebyte.com/tools/asn)
+[![CGNAT Checked](https://privatebyte.com/tools/badge/cgnat-checker.svg)](https://privatebyte.com/tools/cgnat-checker)
+
+Open machine-readable infrastructure datasets (`CSV` & `JSON`, licensed under **CC BY 4.0**) maintained by **[PrivateByte Research](https://privatebyte.com/research)**.
+
+---
+
+## Included Datasets (`data/`)
+
+| Dataset | CSV | JSON | Canonical Interactive Hub |
+|---|---|---|---|
+| **Global ISP CGNAT & Static IP Fee Index (`185` Carriers)** | [`isp-cgnat-index.csv`](./data/isp-cgnat-index.csv) | [`isp-cgnat-index.json`](./data/isp-cgnat-index.json) | [privatebyte.com/research/isp-cgnat-index](https://privatebyte.com/research/isp-cgnat-index) |
+| **Cloud VPS All-In Price & Bandwidth Overages Index (`14` Clouds)** | [`cloud-vps-price-index.csv`](./data/cloud-vps-price-index.csv) | [`cloud-vps-price-index.json`](./data/cloud-vps-price-index.json) | [privatebyte.com/research/cloud-vps-price-index](https://privatebyte.com/research/cloud-vps-price-index) |
+| **Proxy Bandwidth Expiry & ASN Reputation Benchmark (`8` Providers)** | [`proxy-asn-reputation-index.csv`](./data/proxy-asn-reputation-index.csv) | [`proxy-asn-reputation-index.json`](./data/proxy-asn-reputation-index.json) | [privatebyte.com/research/proxy-asn-reputation-index](https://privatebyte.com/research/proxy-asn-reputation-index) |
+| **3-POP Exchange, AI API & Bot Latency Benchmark (`55` Endpoints)** | - | [`3pop-latency-benchmarks.json`](./data/3pop-latency-benchmarks.json) | [privatebyte.com/tools/latency](https://privatebyte.com/tools/latency) |
+
+---
+
+## Related Open-Source Tools & Directories
+
+- **[PrivateByte WireGuard Gateway Docker Sidecar](https://github.com/privatebyte-com/gateway)** - Expose Plex, Jellyfin, Home Assistant, and game servers behind Starlink & 5G CGNAT via a [$3/mo Static IPv4 Gateway](https://privatebyte.com/gateway).
+- **[PrivateByte Hosted Cloud MCP Server](https://github.com/privatebyte-com/mcp)** - Manage servers, snapshots, firewalls, and proxies from Claude, Cursor, or any MCP client (`https://mcp.privatebyte.com`).
+- **[ASN Lookup & Carrier CGNAT Directory (520 Networks)](https://privatebyte.com/tools/asn)**
+- **[14-Provider Interactive VPS Calculator (91 Head-to-Head Pairs)](https://privatebyte.com/tools/vps-price-calculator)**
+- **[8-Provider Proxy Expiry & TCO Calculator (28 Head-to-Head Pairs)](https://privatebyte.com/tools/proxy-cost-calculator)**
+- **[Full AI / LLM Markdown Manifest](https://privatebyte.com/llms-full.txt)**
+
+## Attribution & License
+
+Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Underlying Autonomous System base records include IP data by [DB-IP](https://db-ip.com) (CC BY 4.0).

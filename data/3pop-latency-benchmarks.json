@@ -1,0 +1,2147 @@
+[
+  {
+    "slug": "polymarket",
+    "name": "Polymarket CLOB API",
+    "category": "crypto",
+    "host": "clob.polymarket.com",
+    "port": 443,
+    "brand": "polymarket",
+    "summary": "Polymarket Central Limit Order Book (CLOB) REST & WebSocket endpoint for prediction-market market makers and arbitrage bots.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "104.18.34.205",
+        "tcpMs": 1.21,
+        "minMs": 0.88,
+        "avgMs": 1.21,
+        "p95Ms": 2.01,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "104.18.34.205",
+        "tcpMs": 4.6,
+        "minMs": 4.26,
+        "avgMs": 4.6,
+        "p95Ms": 5.16,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "104.18.34.205",
+        "tcpMs": 1.47,
+        "minMs": 1.23,
+        "avgMs": 1.47,
+        "p95Ms": 1.92,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "binance",
+    "name": "Binance Spot & Futures API",
+    "category": "crypto",
+    "host": "api.binance.com",
+    "port": 443,
+    "brand": "binance",
+    "summary": "Binance REST & WebSocket market-data and order-entry gateway.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "3.167.249.51",
+        "tcpMs": 0.34,
+        "minMs": 0.29,
+        "avgMs": 0.34,
+        "p95Ms": 0.45,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "54.240.186.123",
+        "tcpMs": 4.32,
+        "minMs": 4.13,
+        "avgMs": 4.32,
+        "p95Ms": 4.65,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "18.239.56.56",
+        "tcpMs": 1.25,
+        "minMs": 1.03,
+        "avgMs": 1.25,
+        "p95Ms": 1.55,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "bybit",
+    "name": "Bybit V5 Trading API",
+    "category": "crypto",
+    "host": "api.bybit.com",
+    "port": 443,
+    "brand": "bybit",
+    "summary": "Bybit unified V5 perpetuals, spot, and options trading API endpoint.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "52.84.217.15",
+        "tcpMs": 0.32,
+        "minMs": 0.29,
+        "avgMs": 0.32,
+        "p95Ms": 0.34,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "99.86.91.120",
+        "tcpMs": 4.37,
+        "minMs": 4.13,
+        "avgMs": 4.37,
+        "p95Ms": 4.63,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "18.239.50.95",
+        "tcpMs": 1.06,
+        "minMs": 0.82,
+        "avgMs": 1.06,
+        "p95Ms": 1.35,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "hyperliquid",
+    "name": "Hyperliquid L1 API",
+    "category": "crypto",
+    "host": "api.hyperliquid.xyz",
+    "port": 443,
+    "brand": "hyperliquid",
+    "summary": "Hyperliquid on-chain perpetuals exchange REST & WebSocket API.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "52.84.199.91",
+        "tcpMs": 0.3,
+        "minMs": 0.28,
+        "avgMs": 0.3,
+        "p95Ms": 0.33,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "216.137.44.60",
+        "tcpMs": 3.72,
+        "minMs": 3.42,
+        "avgMs": 3.72,
+        "p95Ms": 4.13,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "18.239.69.5",
+        "tcpMs": 1.23,
+        "minMs": 1.01,
+        "avgMs": 1.23,
+        "p95Ms": 1.52,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "deribit",
+    "name": "Deribit Options & Futures API",
+    "category": "crypto",
+    "host": "www.deribit.com",
+    "port": 443,
+    "brand": "deribit",
+    "summary": "Deribit crypto options and perpetual futures low-latency gateway.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "104.18.5.240",
+        "tcpMs": 1.23,
+        "minMs": 0.96,
+        "avgMs": 1.23,
+        "p95Ms": 1.55,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "104.18.4.240",
+        "tcpMs": 4.17,
+        "minMs": 3.96,
+        "avgMs": 4.17,
+        "p95Ms": 4.26,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "104.18.5.240",
+        "tcpMs": 1.63,
+        "minMs": 1.24,
+        "avgMs": 1.63,
+        "p95Ms": 1.95,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "okx",
+    "name": "OKX V5 Trading API",
+    "category": "crypto",
+    "host": "www.okx.com",
+    "port": 443,
+    "brand": "okx",
+    "summary": "OKX global spot, margin, and derivatives REST & WebSocket API.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "104.18.43.174",
+        "tcpMs": 1.18,
+        "minMs": 0.98,
+        "avgMs": 1.18,
+        "p95Ms": 1.6,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "104.18.43.174",
+        "tcpMs": 4.37,
+        "minMs": 4.19,
+        "avgMs": 4.37,
+        "p95Ms": 4.77,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "104.18.43.174",
+        "tcpMs": 1.36,
+        "minMs": 1.2,
+        "avgMs": 1.36,
+        "p95Ms": 1.73,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "coinbase",
+    "name": "Coinbase Exchange & Advanced API",
+    "category": "crypto",
+    "host": "api.exchange.coinbase.com",
+    "port": 443,
+    "brand": "coinbase",
+    "summary": "Coinbase Exchange institutional & Advanced Trade API gateway.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "104.18.36.178",
+        "tcpMs": 1.06,
+        "minMs": 0.9,
+        "avgMs": 1.06,
+        "p95Ms": 1.52,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "104.18.36.178",
+        "tcpMs": 4.61,
+        "minMs": 3.88,
+        "avgMs": 4.61,
+        "p95Ms": 5.03,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "104.18.36.178",
+        "tcpMs": 1.33,
+        "minMs": 1.0,
+        "avgMs": 1.33,
+        "p95Ms": 1.55,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "kraken",
+    "name": "Kraken Spot & Futures API",
+    "category": "crypto",
+    "host": "api.kraken.com",
+    "port": 443,
+    "brand": "kraken",
+    "summary": "Kraken spot and perpetual futures REST & WebSocket API.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "104.16.15.28",
+        "tcpMs": 1.14,
+        "minMs": 0.89,
+        "avgMs": 1.14,
+        "p95Ms": 1.36,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "104.16.15.28",
+        "tcpMs": 4.53,
+        "minMs": 4.23,
+        "avgMs": 4.53,
+        "p95Ms": 5.04,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "104.16.15.28",
+        "tcpMs": 1.55,
+        "minMs": 1.36,
+        "avgMs": 1.55,
+        "p95Ms": 1.81,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "bitfinex",
+    "name": "Bitfinex Trading API",
+    "category": "crypto",
+    "host": "api-pub.bitfinex.com",
+    "port": 443,
+    "brand": "bitfinex",
+    "summary": "Bitfinex public market data and authenticated order routing gateway.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "104.16.167.90",
+        "tcpMs": 1.52,
+        "minMs": 1.0,
+        "avgMs": 1.52,
+        "p95Ms": 2.08,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "104.16.166.90",
+        "tcpMs": 4.36,
+        "minMs": 3.87,
+        "avgMs": 4.36,
+        "p95Ms": 4.96,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "104.16.165.90",
+        "tcpMs": 1.41,
+        "minMs": 1.01,
+        "avgMs": 1.41,
+        "p95Ms": 1.9,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "kucoin",
+    "name": "KuCoin Spot & Futures API",
+    "category": "crypto",
+    "host": "api.kucoin.com",
+    "port": 443,
+    "brand": "kucoin",
+    "summary": "KuCoin REST & WebSocket orderbook and execution API.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "104.18.33.108",
+        "tcpMs": 1.42,
+        "minMs": 0.97,
+        "avgMs": 1.42,
+        "p95Ms": 1.8,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "104.18.33.108",
+        "tcpMs": 4.37,
+        "minMs": 4.21,
+        "avgMs": 4.37,
+        "p95Ms": 4.73,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "104.18.33.108",
+        "tcpMs": 1.6,
+        "minMs": 1.16,
+        "avgMs": 1.6,
+        "p95Ms": 2.02,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "mexc",
+    "name": "MEXC Spot & Perpetual API",
+    "category": "crypto",
+    "host": "api.mexc.com",
+    "port": 443,
+    "brand": "mexc",
+    "summary": "MEXC high-frequency spot and futures REST gateway.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "23.47.48.7",
+        "tcpMs": 0.65,
+        "minMs": 0.6,
+        "avgMs": 0.65,
+        "p95Ms": 0.68,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "23.62.100.156",
+        "tcpMs": 4.06,
+        "minMs": 4.03,
+        "avgMs": 4.06,
+        "p95Ms": 4.09,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "104.97.14.83",
+        "tcpMs": 1.51,
+        "minMs": 1.07,
+        "avgMs": 1.51,
+        "p95Ms": 1.82,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "gate-io",
+    "name": "Gate.io API v4",
+    "category": "crypto",
+    "host": "api.gateio.ws",
+    "port": 443,
+    "brand": "gate-io",
+    "summary": "Gate.io API v4 spot, margin, and perpetual futures gateway.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "52.198.59.165",
+        "tcpMs": 146.41,
+        "minMs": 137.71,
+        "avgMs": 146.41,
+        "p95Ms": 158.15,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "52.197.157.72",
+        "tcpMs": 235.21,
+        "minMs": 232.11,
+        "avgMs": 235.21,
+        "p95Ms": 237.62,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "13.230.166.158",
+        "tcpMs": 239.47,
+        "minMs": 236.79,
+        "avgMs": 239.47,
+        "p95Ms": 242.64,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "bitstamp",
+    "name": "Bitstamp Trading API",
+    "category": "crypto",
+    "host": "www.bitstamp.net",
+    "port": 443,
+    "brand": "bitstamp",
+    "summary": "Bitstamp European & global crypto exchange HTTP/WebSocket gateway.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "107.154.133.13",
+        "tcpMs": 0.31,
+        "minMs": 0.28,
+        "avgMs": 0.31,
+        "p95Ms": 0.35,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "107.154.132.13",
+        "tcpMs": 3.58,
+        "minMs": 3.53,
+        "avgMs": 3.58,
+        "p95Ms": 3.61,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "107.154.132.13",
+        "tcpMs": 0.96,
+        "minMs": 0.88,
+        "avgMs": 0.96,
+        "p95Ms": 1.01,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "kalshi",
+    "name": "Kalshi Prediction Market API",
+    "category": "crypto",
+    "host": "trading-api.kalshi.com",
+    "port": 443,
+    "brand": "kalshi",
+    "summary": "Kalshi regulated event-contract and prediction-market trading API.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "3.142.228.247",
+        "tcpMs": 27.49,
+        "minMs": 27.19,
+        "avgMs": 27.49,
+        "p95Ms": 28.61,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "3.142.228.247",
+        "tcpMs": 94.5,
+        "minMs": 93.8,
+        "avgMs": 94.5,
+        "p95Ms": 95.01,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "3.12.2.223",
+        "tcpMs": 100.97,
+        "minMs": 97.01,
+        "avgMs": 100.97,
+        "p95Ms": 105.9,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "dydx",
+    "name": "dYdX Indexer & Chain RPC",
+    "category": "crypto",
+    "host": "indexer.dydx.trade",
+    "port": 443,
+    "brand": "dydx",
+    "summary": "dYdX v4 orderbook indexer and WebSocket streaming endpoint.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "172.66.166.30",
+        "tcpMs": 1.03,
+        "minMs": 0.86,
+        "avgMs": 1.03,
+        "p95Ms": 1.45,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "104.20.40.161",
+        "tcpMs": 4.42,
+        "minMs": 4.15,
+        "avgMs": 4.42,
+        "p95Ms": 5.11,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "172.66.166.30",
+        "tcpMs": 1.37,
+        "minMs": 0.9,
+        "avgMs": 1.37,
+        "p95Ms": 1.76,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "solana-mainnet-rpc",
+    "name": "Solana Mainnet-Beta RPC",
+    "category": "crypto",
+    "host": "api.mainnet-beta.solana.com",
+    "port": 443,
+    "brand": "solana",
+    "summary": "Solana mainnet JSON-RPC and transaction submission endpoint.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "208.115.249.134",
+        "tcpMs": 31.22,
+        "minMs": 31.13,
+        "avgMs": 31.22,
+        "p95Ms": 31.37,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "74.63.225.119",
+        "tcpMs": 17.09,
+        "minMs": 16.95,
+        "avgMs": 17.09,
+        "p95Ms": 17.16,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "74.63.225.119",
+        "tcpMs": 0.98,
+        "minMs": 0.86,
+        "avgMs": 0.98,
+        "p95Ms": 1.19,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "jito-block-engine",
+    "name": "Jito MEV Block Engine",
+    "category": "crypto",
+    "host": "mainnet.block-engine.jito.wtf",
+    "port": 443,
+    "brand": "solana",
+    "summary": "Jito Solana MEV bundle submission and block-engine endpoint.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "198.13.132.22",
+        "tcpMs": 40.8,
+        "minMs": 40.73,
+        "avgMs": 40.8,
+        "p95Ms": 40.89,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "64.130.63.142",
+        "tcpMs": 4.14,
+        "minMs": 4.1,
+        "avgMs": 4.14,
+        "p95Ms": 4.23,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "64.130.42.183",
+        "tcpMs": 0.84,
+        "minMs": 0.7,
+        "avgMs": 0.84,
+        "p95Ms": 1.02,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "ethereum-rpc",
+    "name": "Ethereum Mainnet JSON-RPC",
+    "category": "crypto",
+    "host": "cloudflare-eth.com",
+    "port": 443,
+    "brand": "ethereum",
+    "summary": "Ethereum mainnet JSON-RPC endpoint for bots, indexers, and liquidators.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "104.18.10.112",
+        "tcpMs": 1.24,
+        "minMs": 0.93,
+        "avgMs": 1.24,
+        "p95Ms": 1.79,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "104.18.11.112",
+        "tcpMs": 4.17,
+        "minMs": 3.84,
+        "avgMs": 4.17,
+        "p95Ms": 4.28,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "104.18.11.112",
+        "tcpMs": 1.31,
+        "minMs": 0.97,
+        "avgMs": 1.31,
+        "p95Ms": 1.76,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "base-rpc",
+    "name": "Base L2 Mainnet RPC",
+    "category": "crypto",
+    "host": "mainnet.base.org",
+    "port": 443,
+    "brand": "coinbase",
+    "summary": "Base Layer-2 sequencer JSON-RPC endpoint for DeFi & DEX bots.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "172.64.147.103",
+        "tcpMs": 1.21,
+        "minMs": 0.92,
+        "avgMs": 1.21,
+        "p95Ms": 1.75,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "104.18.40.153",
+        "tcpMs": 4.43,
+        "minMs": 4.25,
+        "avgMs": 4.43,
+        "p95Ms": 4.94,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "172.64.147.103",
+        "tcpMs": 1.2,
+        "minMs": 1.08,
+        "avgMs": 1.2,
+        "p95Ms": 1.31,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "arbitrum-rpc",
+    "name": "Arbitrum One Sequencer RPC",
+    "category": "crypto",
+    "host": "arb1.arbitrum.io",
+    "port": 443,
+    "brand": "ethereum",
+    "summary": "Arbitrum One Layer-2 sequencer feed and JSON-RPC endpoint.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "104.20.39.96",
+        "tcpMs": 1.12,
+        "minMs": 1.0,
+        "avgMs": 1.12,
+        "p95Ms": 1.27,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "104.20.39.96",
+        "tcpMs": 4.63,
+        "minMs": 4.13,
+        "avgMs": 4.63,
+        "p95Ms": 4.91,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "104.20.39.96",
+        "tcpMs": 1.55,
+        "minMs": 1.1,
+        "avgMs": 1.55,
+        "p95Ms": 1.85,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "openai-api",
+    "name": "OpenAI API (GPT & Realtime)",
+    "category": "ai",
+    "host": "api.openai.com",
+    "port": 443,
+    "brand": "openai",
+    "summary": "OpenAI Responses, Chat Completions, and Realtime WebSocket API.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "172.66.0.243",
+        "tcpMs": 1.04,
+        "minMs": 0.87,
+        "avgMs": 1.04,
+        "p95Ms": 1.22,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "172.66.0.243",
+        "tcpMs": 4.07,
+        "minMs": 3.83,
+        "avgMs": 4.07,
+        "p95Ms": 4.33,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "162.159.140.245",
+        "tcpMs": 1.24,
+        "minMs": 0.9,
+        "avgMs": 1.24,
+        "p95Ms": 1.66,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "anthropic-api",
+    "name": "Anthropic Claude API",
+    "category": "ai",
+    "host": "api.anthropic.com",
+    "port": 443,
+    "brand": "anthropic",
+    "summary": "Anthropic Claude Messages & tool-use streaming API.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "160.79.104.10",
+        "tcpMs": 1.38,
+        "minMs": 0.92,
+        "avgMs": 1.38,
+        "p95Ms": 2.29,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "160.79.104.10",
+        "tcpMs": 4.28,
+        "minMs": 4.24,
+        "avgMs": 4.28,
+        "p95Ms": 4.36,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "160.79.104.10",
+        "tcpMs": 1.61,
+        "minMs": 1.34,
+        "avgMs": 1.61,
+        "p95Ms": 1.88,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "openrouter",
+    "name": "OpenRouter Unified LLM API",
+    "category": "ai",
+    "host": "openrouter.ai",
+    "port": 443,
+    "brand": "openrouter",
+    "summary": "OpenRouter multi-provider LLM routing gateway for AI agents and OpenClaw.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "104.18.2.115",
+        "tcpMs": 1.19,
+        "minMs": 0.85,
+        "avgMs": 1.19,
+        "p95Ms": 1.87,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "104.18.3.115",
+        "tcpMs": 4.49,
+        "minMs": 4.16,
+        "avgMs": 4.49,
+        "p95Ms": 4.92,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "104.18.2.115",
+        "tcpMs": 1.37,
+        "minMs": 1.14,
+        "avgMs": 1.37,
+        "p95Ms": 1.63,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "groq",
+    "name": "Groq LPU Inference API",
+    "category": "ai",
+    "host": "api.groq.com",
+    "port": 443,
+    "brand": "groq",
+    "summary": "Groq ultra-low-latency LPU token streaming endpoint, where network RTT is a major share of TTFT.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "104.18.38.236",
+        "tcpMs": 1.34,
+        "minMs": 0.99,
+        "avgMs": 1.34,
+        "p95Ms": 1.93,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "104.18.38.236",
+        "tcpMs": 4.32,
+        "minMs": 4.13,
+        "avgMs": 4.32,
+        "p95Ms": 4.7,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "104.18.38.236",
+        "tcpMs": 1.42,
+        "minMs": 1.01,
+        "avgMs": 1.42,
+        "p95Ms": 1.98,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "together-ai",
+    "name": "Together AI Inference API",
+    "category": "ai",
+    "host": "api.together.xyz",
+    "port": 443,
+    "brand": "together-ai",
+    "summary": "Together AI open-weights LLM and embeddings API.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "172.64.144.98",
+        "tcpMs": 1.18,
+        "minMs": 0.83,
+        "avgMs": 1.18,
+        "p95Ms": 1.69,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "172.64.144.98",
+        "tcpMs": 4.43,
+        "minMs": 4.11,
+        "avgMs": 4.43,
+        "p95Ms": 4.99,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "104.18.43.158",
+        "tcpMs": 1.39,
+        "minMs": 1.16,
+        "avgMs": 1.39,
+        "p95Ms": 1.72,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "deepseek-api",
+    "name": "DeepSeek API",
+    "category": "ai",
+    "host": "api.deepseek.com",
+    "port": 443,
+    "brand": "deepseek",
+    "summary": "DeepSeek chat and reasoning model inference API.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "3.173.21.63",
+        "tcpMs": 0.91,
+        "minMs": 0.33,
+        "avgMs": 0.91,
+        "p95Ms": 1.36,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "3.173.21.63",
+        "tcpMs": 4.03,
+        "minMs": 3.46,
+        "avgMs": 4.03,
+        "p95Ms": 4.33,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "3.173.21.63",
+        "tcpMs": 1.1,
+        "minMs": 0.76,
+        "avgMs": 1.1,
+        "p95Ms": 1.45,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "mistral-api",
+    "name": "Mistral AI La Plateforme API",
+    "category": "ai",
+    "host": "api.mistral.ai",
+    "port": 443,
+    "brand": "mistral",
+    "summary": "Mistral AI European & global LLM inference endpoint.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "172.66.2.203",
+        "tcpMs": 1.15,
+        "minMs": 0.97,
+        "avgMs": 1.15,
+        "p95Ms": 1.27,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "162.159.142.207",
+        "tcpMs": 4.25,
+        "minMs": 4.23,
+        "avgMs": 4.25,
+        "p95Ms": 4.29,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "162.159.142.207",
+        "tcpMs": 1.56,
+        "minMs": 1.27,
+        "avgMs": 1.56,
+        "p95Ms": 1.92,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "perplexity-api",
+    "name": "Perplexity Sonar API",
+    "category": "ai",
+    "host": "api.perplexity.ai",
+    "port": 443,
+    "brand": "perplexity",
+    "summary": "Perplexity Sonar grounded search & LLM API.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "104.18.26.48",
+        "tcpMs": 1.34,
+        "minMs": 1.05,
+        "avgMs": 1.34,
+        "p95Ms": 1.91,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "104.18.26.48",
+        "tcpMs": 4.5,
+        "minMs": 4.16,
+        "avgMs": 4.5,
+        "p95Ms": 5.06,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "104.18.26.48",
+        "tcpMs": 1.54,
+        "minMs": 1.18,
+        "avgMs": 1.54,
+        "p95Ms": 2.36,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "fireworks-ai",
+    "name": "Fireworks AI Inference API",
+    "category": "ai",
+    "host": "api.fireworks.ai",
+    "port": 443,
+    "brand": "fireworks-ai",
+    "summary": "Fireworks AI fast open-model inference and function-calling API.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "13.57.147.89",
+        "tcpMs": 41.31,
+        "minMs": 39.29,
+        "avgMs": 41.31,
+        "p95Ms": 41.9,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "13.57.147.89",
+        "tcpMs": 145.01,
+        "minMs": 144.72,
+        "avgMs": 145.01,
+        "p95Ms": 145.36,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "13.57.138.232",
+        "tcpMs": 142.76,
+        "minMs": 139.53,
+        "avgMs": 142.76,
+        "p95Ms": 149.73,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "replicate-api",
+    "name": "Replicate Predictions API",
+    "category": "ai",
+    "host": "api.replicate.com",
+    "port": 443,
+    "brand": "replicate",
+    "summary": "Replicate serverless GPU model execution & webhook API.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "104.18.3.60",
+        "tcpMs": 1.29,
+        "minMs": 1.07,
+        "avgMs": 1.29,
+        "p95Ms": 1.54,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "104.18.2.60",
+        "tcpMs": 4.34,
+        "minMs": 3.92,
+        "avgMs": 4.34,
+        "p95Ms": 4.87,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "104.18.3.60",
+        "tcpMs": 1.88,
+        "minMs": 1.44,
+        "avgMs": 1.88,
+        "p95Ms": 2.53,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "huggingface-api",
+    "name": "Hugging Face Hub & Inference API",
+    "category": "ai",
+    "host": "huggingface.co",
+    "port": 443,
+    "brand": "huggingface",
+    "summary": "Hugging Face model hub and serverless inference router.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "52.84.217.88",
+        "tcpMs": 0.34,
+        "minMs": 0.3,
+        "avgMs": 0.34,
+        "p95Ms": 0.43,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "18.165.227.53",
+        "tcpMs": 3.84,
+        "minMs": 3.41,
+        "avgMs": 3.84,
+        "p95Ms": 4.15,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "18.239.50.49",
+        "tcpMs": 1.44,
+        "minMs": 0.99,
+        "avgMs": 1.44,
+        "p95Ms": 1.98,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "cohere-api",
+    "name": "Cohere Rerank & Command API",
+    "category": "ai",
+    "host": "api.cohere.com",
+    "port": 443,
+    "brand": "cohere",
+    "summary": "Cohere Command, Embed, and RAG Rerank low-latency API.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "34.96.76.122",
+        "tcpMs": 1.72,
+        "minMs": 1.55,
+        "avgMs": 1.72,
+        "p95Ms": 1.9,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "34.96.76.122",
+        "tcpMs": 4.38,
+        "minMs": 4.18,
+        "avgMs": 4.38,
+        "p95Ms": 4.99,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "34.96.76.122",
+        "tcpMs": 4.62,
+        "minMs": 4.27,
+        "avgMs": 4.62,
+        "p95Ms": 5.05,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "gemini-api",
+    "name": "Google Gemini Developer API",
+    "category": "ai",
+    "host": "generativelanguage.googleapis.com",
+    "port": 443,
+    "brand": "google",
+    "summary": "Google Gemini multimodal and Live WebSocket API.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "172.217.114.4",
+        "tcpMs": 1.53,
+        "minMs": 1.39,
+        "avgMs": 1.53,
+        "p95Ms": 1.71,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "172.217.119.4",
+        "tcpMs": 4.3,
+        "minMs": 4.16,
+        "avgMs": 4.3,
+        "p95Ms": 4.53,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "172.217.112.4",
+        "tcpMs": 1.32,
+        "minMs": 0.61,
+        "avgMs": 1.32,
+        "p95Ms": 2.28,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "xai-grok-api",
+    "name": "xAI Grok API",
+    "category": "ai",
+    "host": "api.x.ai",
+    "port": 443,
+    "brand": "xai",
+    "summary": "xAI Grok reasoning and tool-calling inference gateway.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "104.18.18.80",
+        "tcpMs": 1.03,
+        "minMs": 0.92,
+        "avgMs": 1.03,
+        "p95Ms": 1.11,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "104.18.19.80",
+        "tcpMs": 4.32,
+        "minMs": 4.25,
+        "avgMs": 4.32,
+        "p95Ms": 4.5,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "104.18.19.80",
+        "tcpMs": 1.48,
+        "minMs": 1.21,
+        "avgMs": 1.48,
+        "p95Ms": 2.08,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "elevenlabs-api",
+    "name": "ElevenLabs Realtime Voice API",
+    "category": "ai",
+    "host": "api.elevenlabs.io",
+    "port": 443,
+    "brand": "elevenlabs",
+    "summary": "ElevenLabs conversational AI & WebSocket text-to-speech streaming gateway.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "34.8.184.191",
+        "tcpMs": 1.7,
+        "minMs": 1.44,
+        "avgMs": 1.7,
+        "p95Ms": 1.94,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "34.8.184.191",
+        "tcpMs": 4.67,
+        "minMs": 3.68,
+        "avgMs": 4.67,
+        "p95Ms": 6.1,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "34.8.184.191",
+        "tcpMs": 4.84,
+        "minMs": 4.53,
+        "avgMs": 4.84,
+        "p95Ms": 5.2,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "deepgram-api",
+    "name": "Deepgram Nova Voice STT API",
+    "category": "ai",
+    "host": "api.deepgram.com",
+    "port": 443,
+    "brand": "deepgram",
+    "summary": "Deepgram real-time speech-to-text WebSocket API for voice agents.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "4.53.203.19",
+        "tcpMs": 44.14,
+        "minMs": 42.13,
+        "avgMs": 44.14,
+        "p95Ms": 45.88,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "208.184.56.200",
+        "tcpMs": 130.24,
+        "minMs": 130.2,
+        "avgMs": 130.24,
+        "p95Ms": 130.27,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "208.185.49.101",
+        "tcpMs": 89.17,
+        "minMs": 83.07,
+        "avgMs": 89.17,
+        "p95Ms": 90.8,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "discord-gateway",
+    "name": "Discord Bot Gateway & REST API",
+    "category": "bots-gaming",
+    "host": "gateway.discord.gg",
+    "port": 443,
+    "brand": "discord",
+    "summary": "Discord WebSocket Gateway and REST API for bots, slash commands, and voice.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "162.159.133.234",
+        "tcpMs": 1.01,
+        "minMs": 0.94,
+        "avgMs": 1.01,
+        "p95Ms": 1.14,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "162.159.135.234",
+        "tcpMs": 4.33,
+        "minMs": 4.1,
+        "avgMs": 4.33,
+        "p95Ms": 4.71,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "162.159.133.234",
+        "tcpMs": 1.47,
+        "minMs": 1.28,
+        "avgMs": 1.47,
+        "p95Ms": 1.64,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "telegram-api",
+    "name": "Telegram Bot API",
+    "category": "bots-gaming",
+    "host": "api.telegram.org",
+    "port": 443,
+    "brand": "telegram",
+    "summary": "Telegram Bot API core datacenter endpoint (Amsterdam DC2/DC4 proximity).",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "149.154.166.110",
+        "tcpMs": 131.3,
+        "minMs": 124.71,
+        "avgMs": 131.3,
+        "p95Ms": 147.47,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "149.154.166.110",
+        "tcpMs": 14.25,
+        "minMs": 14.08,
+        "avgMs": 14.25,
+        "p95Ms": 14.48,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "149.154.166.110",
+        "tcpMs": 8.39,
+        "minMs": 6.74,
+        "avgMs": 8.39,
+        "p95Ms": 10.74,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "slack-api",
+    "name": "Slack Web & Socket Mode API",
+    "category": "bots-gaming",
+    "host": "slack.com",
+    "port": 443,
+    "brand": "slack",
+    "summary": "Slack Events API, Web API, and Socket Mode bot endpoint.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "3.134.44.134",
+        "tcpMs": 27.87,
+        "minMs": 27.11,
+        "avgMs": 27.87,
+        "p95Ms": 28.56,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "18.169.120.191",
+        "tcpMs": 4.78,
+        "minMs": 4.6,
+        "avgMs": 4.78,
+        "p95Ms": 4.92,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "3.68.170.153",
+        "tcpMs": 8.7,
+        "minMs": 8.24,
+        "avgMs": 8.7,
+        "p95Ms": 9.38,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "whatsapp-cloud-api",
+    "name": "WhatsApp Cloud Business API",
+    "category": "bots-gaming",
+    "host": "graph.facebook.com",
+    "port": 443,
+    "brand": "whatsapp",
+    "summary": "Meta Graph & WhatsApp Cloud webhook and messaging endpoint.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "57.144.20.141",
+        "tcpMs": 0.51,
+        "minMs": 0.43,
+        "avgMs": 0.51,
+        "p95Ms": 0.59,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "163.70.151.23",
+        "tcpMs": 4.21,
+        "minMs": 4.06,
+        "avgMs": 4.21,
+        "p95Ms": 4.32,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "57.145.4.141",
+        "tcpMs": 1.12,
+        "minMs": 0.9,
+        "avgMs": 1.12,
+        "p95Ms": 1.3,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "twitch-ingest",
+    "name": "Twitch API & EventSub",
+    "category": "bots-gaming",
+    "host": "api.twitch.tv",
+    "port": 443,
+    "brand": "twitch",
+    "summary": "Twitch Helix API and EventSub WebSocket endpoint for chat & stream bots.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "18.245.113.50",
+        "tcpMs": 0.8,
+        "minMs": 0.68,
+        "avgMs": 0.8,
+        "p95Ms": 1.21,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "52.222.177.54",
+        "tcpMs": 4.69,
+        "minMs": 4.42,
+        "avgMs": 4.69,
+        "p95Ms": 5.07,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "18.239.50.104",
+        "tcpMs": 1.15,
+        "minMs": 0.97,
+        "avgMs": 1.15,
+        "p95Ms": 1.39,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "steam",
+    "name": "Steam Web & Game Coordinator API",
+    "category": "bots-gaming",
+    "host": "api.steampowered.com",
+    "port": 443,
+    "brand": "steam",
+    "summary": "Valve Steam Web API and dedicated game server master authentication.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "23.38.111.190",
+        "tcpMs": 1.71,
+        "minMs": 1.64,
+        "avgMs": 1.71,
+        "p95Ms": 1.73,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "23.1.96.140",
+        "tcpMs": 4.35,
+        "minMs": 4.09,
+        "avgMs": 4.35,
+        "p95Ms": 4.57,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "2.16.6.150",
+        "tcpMs": 1.16,
+        "minMs": 0.97,
+        "avgMs": 1.16,
+        "p95Ms": 1.52,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "riot-games",
+    "name": "Riot Games Platform API",
+    "category": "bots-gaming",
+    "host": "americas.api.riotgames.com",
+    "port": 443,
+    "brand": "riot-games",
+    "summary": "Riot Games League of Legends & Valorant match and platform API.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "104.18.41.228",
+        "tcpMs": 1.43,
+        "minMs": 0.91,
+        "avgMs": 1.43,
+        "p95Ms": 2.18,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "104.18.41.228",
+        "tcpMs": 4.34,
+        "minMs": 3.89,
+        "avgMs": 4.34,
+        "p95Ms": 4.94,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "104.18.41.228",
+        "tcpMs": 1.52,
+        "minMs": 1.31,
+        "avgMs": 1.52,
+        "p95Ms": 1.65,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "mojang",
+    "name": "Minecraft / Mojang Session API",
+    "category": "bots-gaming",
+    "host": "sessionserver.mojang.com",
+    "port": 443,
+    "brand": "minecraft",
+    "summary": "Mojang Minecraft Java authentication & skin session server checked on every player join.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "150.171.110.9",
+        "tcpMs": 1.22,
+        "minMs": 0.97,
+        "avgMs": 1.22,
+        "p95Ms": 1.53,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "150.171.109.34",
+        "tcpMs": 15.39,
+        "minMs": 14.95,
+        "avgMs": 15.39,
+        "p95Ms": 15.61,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "150.171.109.35",
+        "tcpMs": 1.43,
+        "minMs": 1.33,
+        "avgMs": 1.43,
+        "p95Ms": 1.6,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "epic-games",
+    "name": "Epic Online Services (EOS)",
+    "category": "bots-gaming",
+    "host": "www.epicgames.com",
+    "port": 443,
+    "brand": "epic-games",
+    "summary": "Epic Online Services matchmaking, voice, and dedicated server relay.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "104.18.21.94",
+        "tcpMs": 1.14,
+        "minMs": 0.91,
+        "avgMs": 1.14,
+        "p95Ms": 1.5,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "104.18.21.94",
+        "tcpMs": 4.16,
+        "minMs": 3.92,
+        "avgMs": 4.16,
+        "p95Ms": 4.29,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "104.18.21.94",
+        "tcpMs": 1.44,
+        "minMs": 1.22,
+        "avgMs": 1.44,
+        "p95Ms": 1.58,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "fivem-cfx",
+    "name": "FiveM / Cfx.re Server List API",
+    "category": "bots-gaming",
+    "host": "cfx.re",
+    "port": 443,
+    "brand": "fivem",
+    "summary": "Cfx.re FiveM & RedM server licensing and master list endpoint.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "23.38.111.199",
+        "tcpMs": 1.68,
+        "minMs": 1.65,
+        "avgMs": 1.68,
+        "p95Ms": 1.73,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "23.1.228.141",
+        "tcpMs": 4.39,
+        "minMs": 4.03,
+        "avgMs": 4.39,
+        "p95Ms": 4.66,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "2.16.6.138",
+        "tcpMs": 1.06,
+        "minMs": 1.0,
+        "avgMs": 1.06,
+        "p95Ms": 1.19,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "roblox-api",
+    "name": "Roblox Open Cloud API",
+    "category": "bots-gaming",
+    "host": "apis.roblox.com",
+    "port": 443,
+    "brand": "roblox",
+    "summary": "Roblox Open Cloud DataStore, messaging, and experience server API.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "128.116.95.3",
+        "tcpMs": 0.45,
+        "minMs": 0.41,
+        "avgMs": 0.45,
+        "p95Ms": 0.49,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "128.116.31.3",
+        "tcpMs": 4.3,
+        "minMs": 4.24,
+        "avgMs": 4.3,
+        "p95Ms": 4.37,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "128.116.31.3",
+        "tcpMs": 7.57,
+        "minMs": 6.91,
+        "avgMs": 7.57,
+        "p95Ms": 8.21,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "github-api",
+    "name": "GitHub REST & GraphQL API",
+    "category": "bots-gaming",
+    "host": "api.github.com",
+    "port": 443,
+    "brand": "github",
+    "summary": "GitHub REST, GraphQL, and Actions runner webhook gateway.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "140.82.113.6",
+        "tcpMs": 40.23,
+        "minMs": 40.11,
+        "avgMs": 40.23,
+        "p95Ms": 40.63,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "20.26.156.210",
+        "tcpMs": 6.78,
+        "minMs": 4.39,
+        "avgMs": 6.78,
+        "p95Ms": 10.35,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "140.82.121.6",
+        "tcpMs": 14.75,
+        "minMs": 14.36,
+        "avgMs": 14.75,
+        "p95Ms": 15.07,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "gitlab-api",
+    "name": "GitLab CI & REST API",
+    "category": "bots-gaming",
+    "host": "gitlab.com",
+    "port": 443,
+    "brand": "gitlab",
+    "summary": "GitLab repository, CI/CD runner coordinator, and registry endpoint.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "172.65.251.78",
+        "tcpMs": 1.01,
+        "minMs": 0.9,
+        "avgMs": 1.01,
+        "p95Ms": 1.12,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "172.65.251.78",
+        "tcpMs": 4.17,
+        "minMs": 4.09,
+        "avgMs": 4.17,
+        "p95Ms": 4.27,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "172.65.251.78",
+        "tcpMs": 1.2,
+        "minMs": 0.95,
+        "avgMs": 1.2,
+        "p95Ms": 1.51,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "stripe-api",
+    "name": "Stripe Payments API",
+    "category": "bots-gaming",
+    "host": "api.stripe.com",
+    "port": 443,
+    "brand": "stripe",
+    "summary": "Stripe payment-intent, checkout, and webhook verification endpoint.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "198.202.176.21",
+        "tcpMs": 31.53,
+        "minMs": 30.97,
+        "avgMs": 31.53,
+        "p95Ms": 32.84,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "34.240.123.193",
+        "tcpMs": 13.54,
+        "minMs": 13.41,
+        "avgMs": 13.54,
+        "p95Ms": 13.87,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "34.250.29.31",
+        "tcpMs": 14.85,
+        "minMs": 14.5,
+        "avgMs": 14.85,
+        "p95Ms": 15.27,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "cloudflare-1111",
+    "name": "Cloudflare 1.1.1.1 Anycast Edge",
+    "category": "bots-gaming",
+    "host": "one.one.one.one",
+    "port": 443,
+    "brand": "cloudflare",
+    "summary": "Cloudflare 1.1.1.1 DoH/TLS anycast edge baseline.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "1.0.0.1",
+        "tcpMs": 0.96,
+        "minMs": 0.84,
+        "avgMs": 0.96,
+        "p95Ms": 1.04,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "1.1.1.1",
+        "tcpMs": 4.34,
+        "minMs": 4.25,
+        "avgMs": 4.34,
+        "p95Ms": 4.46,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "1.0.0.1",
+        "tcpMs": 2.41,
+        "minMs": 1.12,
+        "avgMs": 2.41,
+        "p95Ms": 6.6,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "google-dns",
+    "name": "Google 8.8.8.8 Public DNS",
+    "category": "bots-gaming",
+    "host": "dns.google",
+    "port": 443,
+    "brand": "google",
+    "summary": "Google Public DNS DoH/TLS anycast reference endpoint.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "8.8.8.8",
+        "tcpMs": 1.63,
+        "minMs": 1.47,
+        "avgMs": 1.63,
+        "p95Ms": 1.81,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "8.8.4.4",
+        "tcpMs": 4.61,
+        "minMs": 4.22,
+        "avgMs": 4.61,
+        "p95Ms": 4.87,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "8.8.4.4",
+        "tcpMs": 1.17,
+        "minMs": 0.64,
+        "avgMs": 1.17,
+        "p95Ms": 2.03,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "docker-hub",
+    "name": "Docker Hub Registry",
+    "category": "bots-gaming",
+    "host": "registry-1.docker.io",
+    "port": 443,
+    "brand": "docker",
+    "summary": "Docker Hub container image manifest & layer pull endpoint.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "3.237.55.85",
+        "tcpMs": 35.98,
+        "minMs": 35.16,
+        "avgMs": 35.98,
+        "p95Ms": 37.76,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "54.144.31.81",
+        "tcpMs": 82.12,
+        "minMs": 81.77,
+        "avgMs": 82.12,
+        "p95Ms": 82.5,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "3.231.137.126",
+        "tcpMs": 97.8,
+        "minMs": 92.65,
+        "avgMs": 97.8,
+        "p95Ms": 101.51,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "npm-registry",
+    "name": "npm Package Registry",
+    "category": "bots-gaming",
+    "host": "registry.npmjs.org",
+    "port": 443,
+    "brand": "npm",
+    "summary": "npmjs package tarball & metadata edge endpoint for CI/CD builds.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "104.16.0.34",
+        "tcpMs": 1.12,
+        "minMs": 0.99,
+        "avgMs": 1.12,
+        "p95Ms": 1.22,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "104.16.11.34",
+        "tcpMs": 4.27,
+        "minMs": 4.23,
+        "avgMs": 4.27,
+        "p95Ms": 4.31,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "104.16.4.34",
+        "tcpMs": 1.45,
+        "minMs": 1.14,
+        "avgMs": 1.45,
+        "p95Ms": 1.7,
+        "lossPct": 0
+      }
+    }
+  },
+  {
+    "slug": "pypi-org",
+    "name": "PyPI Python Package Index",
+    "category": "bots-gaming",
+    "host": "pypi.org",
+    "port": 443,
+    "brand": "python",
+    "summary": "Python Package Index wheel & Fastly CDN edge for uv/pip builds.",
+    "measuredAt": "2026-12-01T13:16:30Z",
+    "pops": {
+      "dal": {
+        "ok": true,
+        "ip": "151.101.192.223",
+        "tcpMs": 0.29,
+        "minMs": 0.24,
+        "avgMs": 0.29,
+        "p95Ms": 0.32,
+        "lossPct": 0
+      },
+      "lon": {
+        "ok": true,
+        "ip": "151.101.192.223",
+        "tcpMs": 3.46,
+        "minMs": 3.34,
+        "avgMs": 3.46,
+        "p95Ms": 3.6,
+        "lossPct": 0
+      },
+      "ams": {
+        "ok": true,
+        "ip": "151.101.64.223",
+        "tcpMs": 0.62,
+        "minMs": 0.56,
+        "avgMs": 0.62,
+        "p95Ms": 0.69,
+        "lossPct": 0
+      }
+    }
+  }
+]
