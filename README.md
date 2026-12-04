@@ -16,10 +16,16 @@ Open machine-readable infrastructure datasets (`CSV` & `JSON`, licensed under **
 | **Cloud VPS All-In Price & Bandwidth Overages Index (`14` Clouds)** | [`cloud-vps-price-index.csv`](./data/cloud-vps-price-index.csv) | [`cloud-vps-price-index.json`](./data/cloud-vps-price-index.json) | [privatebyte.com/research/cloud-vps-price-index](https://privatebyte.com/research/cloud-vps-price-index) |
 | **Proxy Bandwidth Expiry & ASN Reputation Benchmark (`8` Providers)** | [`proxy-asn-reputation-index.csv`](./data/proxy-asn-reputation-index.csv) | [`proxy-asn-reputation-index.json`](./data/proxy-asn-reputation-index.json) | [privatebyte.com/research/proxy-asn-reputation-index](https://privatebyte.com/research/proxy-asn-reputation-index) |
 | **3-POP Exchange, AI API & Bot Latency Benchmark (`55` Endpoints)** | - | [`3pop-latency-benchmarks.json`](./data/3pop-latency-benchmarks.json) | [privatebyte.com/tools/latency](https://privatebyte.com/tools/latency) |
+| **3-POP KVM VPS Network Throughput & Compute Benchmarks (`UK`, `NL`, `US`)** | [`yabs-3pop-benchmarks.csv`](./data/yabs-3pop-benchmarks.csv) | [`yabs-3pop-benchmarks.json`](./data/yabs-3pop-benchmarks.json) | [privatebyte.com/benchmarks](https://privatebyte.com/benchmarks) |
 
 ---
 
 ## Related Open-Source Tools & Directories
+
+- **[Open Infrastructure Benchmarks Hub](https://privatebyte.com/benchmarks)** - Reproducible 3-POP throughput, 55-endpoint RTT, 14-cloud VPS TCO, 8-provider proxy expiry math, and post-quantum audits.
+- **[Compare PrivateByte vs 18 Incumbents](https://privatebyte.com/compare)** - Side-by-side switch guides for Cloud VPS, Proxy, and Static IP/Tunnel providers.
+- **[Technical Buyer Q&A Glossary (28 Answers)](https://privatebyte.com/glossary)** - Direct engineering answers on Crypto VPS, CGNAT/Static IP, Residential Proxies, and KVM VPS.
+- **[pqc-audit Open-Source Post-Quantum CLI (MIT)](https://github.com/privatebyte-com/pqc-audit)** - 5-second read-only audit for OpenSSH ML-KEM, TLS 1.3 `X25519MLKEM768`, and WireGuard PSKs.
 
 - **[PrivateByte WireGuard Gateway Docker Sidecar](https://github.com/privatebyte-com/gateway)** - Expose Plex, Jellyfin, Home Assistant, and game servers behind Starlink & 5G CGNAT via a [$3/mo Static IPv4 Gateway](https://privatebyte.com/gateway).
 - **[PrivateByte Hosted Cloud MCP Server](https://github.com/privatebyte-com/mcp)** - Manage servers, snapshots, firewalls, and proxies from Claude, Cursor, or any MCP client (`https://mcp.privatebyte.com`).

@@ -1,0 +1,62 @@
+{
+  "dataset": "PrivateByte 3-POP KVM VPS Network Throughput & Compute Benchmarks",
+  "canonicalUrl": "https://privatebyte.com/benchmarks",
+  "updated": "2026-12-04",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "attribution": "PrivateByte Research (https://privatebyte.com/benchmarks) · Measured via YABS (https://github.com/masonr/yet-another-bench-script) & Geekbench 6",
+  "sku": "Orbit (2 vCPU / 4 GB RAM / 50 GB SSD / 250 Mbps unmetered, $7.99/mo)",
+  "count": 3,
+  "records": [
+    {
+      "pop": "London (UK)",
+      "code": "uk",
+      "location": "London, United Kingdom",
+      "measuredAtUtc": "2026-12-02T00:00:37Z",
+      "virtualization": "Full KVM (2 vCPU, AES-NI, Nested Virt)",
+      "storageClass": "50 GB SSD",
+      "portSpec": "250 Mbps Unmetered",
+      "iperfNearestTarget": "London 10G",
+      "iperfNearestSendMbps": 236,
+      "iperfNearestRecvMbps": 238,
+      "iperfNearestPingMs": 4.3,
+      "iperfNycPingMs": 74.6,
+      "geekbench6Single": 972,
+      "geekbench6Multi": 1748,
+      "geekbench6Url": "https://browser.geekbench.com/v6/cpu/19548010"
+    },
+    {
+      "pop": "Amsterdam (NL)",
+      "code": "nl",
+      "location": "Amsterdam, Netherlands",
+      "measuredAtUtc": "2026-12-02T00:00:42Z",
+      "virtualization": "Full KVM (2 vCPU, AES-NI, Nested Virt)",
+      "storageClass": "50 GB SSD",
+      "portSpec": "250 Mbps Unmetered",
+      "iperfNearestTarget": "Amsterdam 100G",
+      "iperfNearestSendMbps": 247,
+      "iperfNearestRecvMbps": 238,
+      "iperfNearestPingMs": 1.53,
+      "iperfNycPingMs": 75.6,
+      "geekbench6Single": 819,
+      "geekbench6Multi": 1323,
+      "geekbench6Url": "https://browser.geekbench.com/v6/cpu/19545750"
+    },
+    {
+      "pop": "Dallas (US)",
+      "code": "us",
+      "location": "Dallas, Texas, United States",
+      "measuredAtUtc": "2026-12-02T00:00:41Z",
+      "virtualization": "Full KVM (2 vCPU, AES-NI, Nested Virt)",
+      "storageClass": "50 GB SSD",
+      "portSpec": "250 Mbps Unmetered",
+      "iperfNearestTarget": "Los Angeles 10G",
+      "iperfNearestSendMbps": 245,
+      "iperfNearestRecvMbps": 236,
+      "iperfNearestPingMs": 30.6,
+      "iperfNycPingMs": 47.4,
+      "geekbench6Single": null,
+      "geekbench6Multi": null,
+      "geekbench6Url": null
+    }
+  ]
+}

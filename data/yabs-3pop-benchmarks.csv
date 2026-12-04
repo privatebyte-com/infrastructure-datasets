@@ -1,0 +1,4 @@
+pop,code,measured_at_utc,virtualization,storage_class,port_spec,iperf_nearest_target,iperf_nearest_send_mbps,iperf_nearest_recv_mbps,iperf_nearest_ping_ms,iperf_nyc_ping_ms,geekbench6_single,geekbench6_multi,geekbench6_url
+London (UK),uk,2026-12-02T00:00:37Z,"Full KVM (2 vCPU, AES-NI, Nested Virt)",50 GB SSD,250 Mbps Unmetered,London 10G,236,238,4.3,74.6,972,1748,https://browser.geekbench.com/v6/cpu/19548010
+Amsterdam (NL),nl,2026-12-02T00:00:42Z,"Full KVM (2 vCPU, AES-NI, Nested Virt)",50 GB SSD,250 Mbps Unmetered,Amsterdam 100G,247,238,1.53,75.6,819,1323,https://browser.geekbench.com/v6/cpu/19545750
+Dallas (US),us,2026-12-02T00:00:41Z,"Full KVM (2 vCPU, AES-NI, Nested Virt)",50 GB SSD,250 Mbps Unmetered,Los Angeles 10G,245,236,30.6,47.4,,,
