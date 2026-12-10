@@ -1,3 +1,13 @@
+<p align="center">
+  <img src="./assets/banner.svg" alt="PrivateByte infrastructure-datasets banner" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/license-CC%20BY%204.0-111317?style=flat-square&labelColor=090a0b" alt="CC BY 4.0" />
+  <img src="https://img.shields.io/badge/format-CSV%20%2B%20JSON-111317?style=flat-square&labelColor=090a0b" alt="CSV + JSON" />
+  <a href="https://privatebyte.com/research"><img src="https://img.shields.io/badge/PrivateByte-Research-fafafa?style=flat-square&labelColor=090a0b" alt="PrivateByte Research" /></a>
+</p>
+
 # Open Infrastructure Datasets (CGNAT, Cloud VPS TCO, Proxy Expiry & 3-POP RTT)
 
 [![3-POP Latency Verified](https://privatebyte.com/tools/badge/latency.svg)](https://privatebyte.com/tools/latency)
